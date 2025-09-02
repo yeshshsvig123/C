@@ -1,0 +1,424 @@
+1) PROGRAM TO PRINT NAME COURSE AND UNIVERSITY.
+
+#include <stdio.h>
+
+int main() {
+    // Printing details
+    printf("Name      : Yeshshsvi Gupta\n");
+    printf("Course    : B.Tech AI/ML\n");
+    printf("University: Chandigarh University\n");
+
+    return 0;
+}
+---------------------------------------------------------------------------------
+2)Write a program that prints "C is a powerful language" five times.
+
+
+#include <stdio.h>
+
+int main() {
+    int i;
+
+    for(i = 1; i <= 5; i++) {
+        printf("C is a powerful language\n");
+    }
+
+    return 0;
+}
+---------------------------------------------------------------------------------------------------
+3)Write a program to display “Welcome to C Programming” using a separate user-defined function.
+
+
+#include <stdio.h>
+void displayMessage() {
+    printf("Welcome to C Programming\n");
+}
+
+int main() {
+     displayMessage();
+
+    return 0;
+}
+------------------------------------------------------------------------------------------------------------------
+4)Write a program with two functions: one to calculate the square of a number and another to calculate the cube.
+
+#include <stdio.h>
+int square(int n) {
+    return n * n;
+}
+int cube(int n) {
+    return n * n * n;
+}
+
+int main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    printf("Square of %d = %d\n", num, square(num));
+    printf("Cube of %d = %d\n", num, cube(num));
+
+    return 0;
+}
+--------------------------------------------------------------------------------------------------------------------
+5)Write a program to demonstrate portability 
+
+#include <stdio.h>
+
+int main() {
+    int a, b, sum;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    sum = a + b;
+
+    printf("The sum of %d and %d is %d\n", a, b, sum);
+    printf("This program demonstrates portability in C.\n");
+
+    return 0;
+}
+-----------------------------------------------------------------------------------------------------------------
+6)Write a program that uses a function to print your roll number and name.
+
+#include <stdio.h>
+void printDetails() {
+    printf("Roll Number : 3250\n");
+    printf("Name        : Yeshshsvi Gupta\n");
+}
+
+int main() {
+     printDetails();
+
+    return 0;
+}
+------------------------------------------------------------------------------------------------------------------
+7)Write a program to declare and print an integer, a float, and a character variable.
+
+#include <stdio.h>
+
+int main() {
+    int myInt = 25;
+    float myFloat = 3.14;
+    char myChar = 'A';
+    printf("Integer value : %d\n", myInt);
+    printf("Float value   : %.2f\n", myFloat);
+    printf("Character     : %c\n", myChar);
+
+    return 0;
+}
+---------------------------------------------------------------------------------------------------------------
+8)Write a program to demonstrate the use of const keyword.
+
+#include <stdio.h>
+
+int main() {
+    const int rollNumber = 3250;
+    const float pi = 3.14159;
+    const char grade = 'A';
+
+    printf("Roll Number : %d\n", rollNumber);
+    printf("Value of PI : %.2f\n", pi);
+    printf("Grade       : %c\n", grade);
+
+    return 0;
+}
+------------------------------------------------------------------------------------------------------------------
+9)Write a program to define a symbolic constant for the value of Pi and calculate the area of a circle.
+
+#include <stdio.h>
+#define PI 3.14159
+
+int main() {
+    float radius, area;
+
+    printf("Enter the radius of the circle: ");
+    scanf("%f", &radius);
+
+    area = PI * radius * radius;
+
+    printf("Area of the circle = %.2f\n", area);
+
+    return 0;
+}
+-------------------------------------------------------------------------------------------------------------------
+10)Write a program to input an integer and a float and print their sum.
+
+#include <stdio.h>
+
+int main() {
+    int numInt;
+    float numFloat, sum;
+
+    printf("Enter an integer: ");
+    scanf("%d", &numInt);
+
+    printf("Enter a float: ");
+    scanf("%f", &numFloat);
+
+    sum = numInt + numFloat;
+
+    printf("Sum = %.2f\n", sum);
+
+    return 0;
+}
+-----------------------------------------------------------------------------------------------------------
+11)Write a program to demonstrate implicit type conversion in an expression.
+
+#include <stdio.h>
+
+int main() {
+    int x = 10;
+    float y = 3.5;
+    float result;
+
+    result = x + y;  // int x is implicitly converted to float
+
+    printf("Integer x = %d\n", x);
+    printf("Float y = %.2f\n", y);
+    printf("Result of x + y = %.2f\n", result);
+
+    return 0;
+}
+--------------------------------------------------------------------------------------------------------------
+12)Write a program to demonstrate explicit type casting by converting float to int.
+
+#include <stdio.h>
+
+int main() {
+    float num = 7.85;
+    int converted;
+
+    converted = (int) num;  // Explicit type casting
+
+    printf("Original float value  = %.2f\n", num);
+    printf("After casting to int  = %d\n", converted);
+
+    return 0;
+}
+------------------------------------------------------------------------------------------------------
+13)Write a program to find the ASCII value of a given character.
+
+#include <stdio.h>
+
+int main() {
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    printf("The ASCII value of '%c' is %d\n", ch, ch);
+
+    return 0;
+}
+-----------------------------------------------------------------------------------------------------
+14)Write a program to perform all arithmetic operations on two numbers.
+
+#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("Addition       : %d + %d = %d\n", a, b, a + b);
+    printf("Subtraction    : %d - %d = %d\n", a, b, a - b);
+    printf("Multiplication : %d * %d = %d\n", a, b, a * b);
+
+    if (b != 0) {
+        printf("Division       : %d / %d = %d\n", a, b, a / b);
+        printf("Modulus        : %d %% %d = %d\n", a, b, a % b);
+    } else {
+        printf("Division and Modulus not possible (denominator is 0).\n");
+    }
+
+    return 0;
+}
+------------------------------------------------------------------------------------------------------------
+15)Write a program to check whether a number is even or odd using modulus operator.
+
+#include <stdio.h>
+
+int main() {
+    int num;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    if (num % 2 == 0) {
+        printf("%d is Even\n", num);
+    } else {
+        printf("%d is Odd\n", num);
+    }
+
+    return 0;
+}
+--------------------------------------------------------------------------------------------------------------
+16)Write a program to demonstrate the difference between pre-increment and post-increment
+
+#include <stdio.h>
+
+int main() {
+    int a = 5, b, c;
+
+    // Post-increment: value is used first, then incremented
+    b = a++;
+    printf("Post-increment:\n");
+    printf("Value assigned to b = %d\n", b);
+    printf("Value of a after post-increment = %d\n\n", a);
+
+    // Reset value
+    a = 5;
+
+    // Pre-increment: value is incremented first, then used
+    c = ++a;
+    printf("Pre-increment:\n");
+    printf("Value assigned to c = %d\n", c);
+    printf("Value of a after pre-increment = %d\n", a);
+
+    return 0;
+}
+------------------------------------------------------------------------------------------------------------
+17)Write a program to calculate the simple interest (SI = P × R × T / 100).
+
+#include <stdio.h>
+
+int main() {
+    float P, R, T, SI;
+
+    printf("Enter Principal amount: ");
+    scanf("%f", &P);
+
+    printf("Enter Rate of interest: ");
+    scanf("%f", &R);
+
+    printf("Enter Time (in years): ");
+    scanf("%f", &T);
+
+    SI = (P * R * T) / 100;
+
+    printf("Simple Interest = %.2f\n", SI);
+
+    return 0;
+}
+---------------------------------------------------------------------------------------------------------------
+18)Write a program to evaluate the expression: (a + b) * (c - d).
+
+#include <stdio.h>
+
+int main() {
+    int a, b, c, d, result;
+
+    printf("Enter values of a, b, c, and d: ");
+    scanf("%d %d %d %d", &a, &b, &c, &d);
+
+    result = (a + b) * (c - d);
+
+    printf("Result of (a + b) * (c - d) = %d\n", result);
+
+    return 0;
+}
+-----------------------------------------------------------------------------------------------------
+19)Write a program to input two integers and print their sum, difference, product, and quotient.
+
+#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("Sum        = %d\n", a + b);
+    printf("Difference = %d\n", a - b);
+    printf("Product    = %d\n", a * b);
+
+    if (b != 0) {
+        printf("Quotient   = %d\n", a / b);
+    } else {
+        printf("Quotient   = Undefined (division by zero not allowed)\n");
+    }
+
+    return 0;
+}
+----------------------------------------------------------------------------------------------------------------------
+20)Write a program to input name, age, and percentage of a student, and print them in a formatted way.
+
+#include <stdio.h>
+
+int main() {
+    char name[50];
+    int age;
+    float percentage;
+
+    printf("Enter name: ");
+    scanf("%s", name);  // will read only one word (no spaces)
+
+    printf("Enter age: ");
+    scanf("%d", &age);
+
+    printf("Enter percentage: ");
+    scanf("%f", &percentage);
+
+    printf("\n--- Student Details ---\n");
+    printf("Name       : %s\n", name);
+    printf("Age        : %d years\n", age);
+    printf("Percentage : %.2f%%\n", percentage);
+
+    return 0;
+}
+---------------------------------------------------------------------------------------------------------------------
+21)Write a program to input radius of a circle and print area and circumference.
+
+#include <stdio.h>
+#define PI 3.14159
+
+int main() {
+    float radius, area, circumference;
+
+    printf("Enter the radius of the circle: ");
+    scanf("%f", &radius);
+
+    area = PI * radius * radius;
+    circumference = 2 * PI * radius;
+
+    printf("Area of the circle         = %.2f\n", area);
+    printf("Circumference of the circle = %.2f\n", circumference);
+
+    return 0;
+}
+--------------------------------------------------------------------------------------------------------------------
+22)Write a program to input temperature in Celsius and convert it into Fahrenheit.
+
+#include <stdio.h>
+
+int main() {
+    float celsius, fahrenheit;
+
+    printf("Enter temperature in Celsius: ");
+    scanf("%f", &celsius);
+
+    fahrenheit = (celsius * 9 / 5) + 32;
+
+    printf("Temperature in Fahrenheit = %.2f\n", fahrenheit);
+
+    return 0;
+}
+-------------------------------------------------------------------------------------------------------------
+23)Write a program to input marks of 3 subjects and print the average.
+
+#include <stdio.h>
+
+int main() {
+    float sub1, sub2, sub3, average;
+
+    printf("Enter marks of 3 subjects: ");
+    scanf("%f %f %f", &sub1, &sub2, &sub3);
+
+    average = (sub1 + sub2 + sub3) / 3;
+
+    printf("Average Marks = %.2f\n", average);
+
+    return 0;
+}
+---------------------------------------------------------------------------------------------------------------
